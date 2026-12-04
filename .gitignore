@@ -1,0 +1,10 @@
+# Données personnelles : ne jamais versionner
+data/
+.env
+*.token
+garmin_tokens/
+
+__pycache__/
+*.egg-info/
+.venv/
+.pytest_cache/
